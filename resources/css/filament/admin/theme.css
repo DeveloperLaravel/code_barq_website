@@ -1,0 +1,20 @@
+@import '/vendor/filament/filament/resources/css/theme.css';
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* دعم اللغة العربية */
+html[lang="ar"] {
+    direction: rtl;
+    text-align: right;
+}
+/* تحسين محاذاة عناصر Filament */
+.fi-simple-layout,
+.fi-layout,
+.fi-main {
+    direction: rtl;
+    text-align: right;
+}
+
